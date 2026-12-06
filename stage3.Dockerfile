@@ -8,7 +8,7 @@
 # sources and verifies its checksum as well as its gpg signature.
 
 ARG BOOTSTRAP
-FROM --platform=$BUILDPLATFORM ${BOOTSTRAP:-alpine:3.23} as builder
+FROM --platform=$BUILDPLATFORM ${BOOTSTRAP:-alpine:3.23} AS builder
 
 WORKDIR /gentoo
 
